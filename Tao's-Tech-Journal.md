@@ -13,4 +13,4 @@
 *Login is taozimmer and pswd is TheUsual+2@
 
 ### Items to Research ###
-IPv4 Properties
+[IPv4 Properties](https://github.com/BitterCandies/SYS255_F19/wiki/IPv4-Properties)
