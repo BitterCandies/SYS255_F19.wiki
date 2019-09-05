@@ -14,3 +14,6 @@
 
 ### Items to Research ###
 [IPv4 Properties](https://github.com/BitterCandies/SYS255_F19/wiki/IPv4-Properties)
+
+## 9-5-2019 ADDS Lab ##
+   This lab was about configuring 
