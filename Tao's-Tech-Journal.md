@@ -1,5 +1,5 @@
 # SYS255-F19 # 
-# 8-29-2019 # 
+## 8-29-2019 ## 
    In this lab, I configured a firewall and connected it to a special LAN and a WAN. This was done by first connecting it to two network adapters and then assigning it its IP addresses. I assigned the interfaces in the console and then set the interface IP Addresses. Once that was done, I moved on to the Windows 10 Workstation and began by configuring it to connect to the LAN. It appeared there was a problem with the administrator login, so I created an administrator account to get into the Workstation with. Following that, I had to change the IPv4 properties of the Workstation to connect properly to the LAN. Then I connected the Workstation to the internet and finished up.
 
    I was confused with how to rename the computer and thus got further into the lab before realizing I would need to rename the computer and then restart it to gain the proper results. 
