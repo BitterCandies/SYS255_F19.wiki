@@ -27,8 +27,8 @@
 *tao.zimmerman Password is FOURWORDSALLLOWERCASE1!
 
 ### Other Items to Research ###
-DSRM
+[DSRM](https://github.com/BitterCandies/SYS255_F19/wiki/DSRM)
 
-DNS Record Types
+[DNS Record Types](https://github.com/BitterCandies/SYS255_F19/wiki/DNS-Record-Types)
 
-Server Manager
+[Server Manager](https://github.com/BitterCandies/SYS255_F19/wiki/Server-Manager)
