@@ -17,7 +17,8 @@
 
 ## 9-5-2019 ADDS Lab ##
    This lab was about configuring the ad01 and such. I set the administrator password to something pretty strong. I then configured things on the Server Manager and checked the networking that was set in a cmd prompt. Following that, I added the Active Directory Domain Services feature. After that, I created a new 'forest' which was named tao.local. Upon doing that and rebooting, I logged back in as the Domain Administrator and used the password created earlier. In order to access fw01 by name, I configured the DNS record so it would resolve the domain name to the proper IP.
-   After that, we needed it to be able to reverse lookup, which would mean we would need to be able to get the domain name from the ip address.
+
+   After that, we needed it to be able to reverse lookup, which would mean we would need to be able to get the domain name from the ip address. 
 
 *Administrator Password is Fourwordsalluppercase1@
 
