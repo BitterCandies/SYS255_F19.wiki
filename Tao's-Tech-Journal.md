@@ -32,3 +32,8 @@
 [DNS Record Types](https://github.com/BitterCandies/SYS255_F19/wiki/DNS-Record-Types)
 
 [Server Manager](https://github.com/BitterCandies/SYS255_F19/wiki/Server-Manager)
+
+### Other Things to Note ###
+ad01 hostname is ad01-taozimm
+
+fw01 hostname is fw1-taozimmerman
