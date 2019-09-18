@@ -45,4 +45,4 @@ ad01 hostname is ad01-taozimm
 
 fw01 hostname is fw1-taozimmerman
 
-dhcp01 hostname is dhcp01-tao(to be confirmed)
+dhcp01 hostname is dhcp01-tao
