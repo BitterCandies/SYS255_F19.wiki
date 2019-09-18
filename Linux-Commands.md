@@ -22,3 +22,7 @@ w (to list logged in users)
 
 commandName --help (to get help on a specific command)
 
+ls (lists contents of directory (as opposed to tree, which shows the actual directory tree beneath the stated main)
+
+tree -a [insertDirectoryName] (shows directory tree beneath the stated directory)
+
