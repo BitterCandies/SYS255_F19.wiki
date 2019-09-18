@@ -38,6 +38,8 @@
 
 [Server Manager](https://github.com/BitterCandies/SYS255_F19/wiki/Server-Manager)
 
+[Linux Commands](https://github.com/BitterCandies/SYS255_F19/wiki/Linux-Commands)
+
 ### Other Things to Note ###
 ad01 hostname is ad01-taozimm
 
