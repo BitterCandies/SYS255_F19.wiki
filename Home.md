@@ -40,6 +40,10 @@
 
 [Linux Commands](https://github.com/BitterCandies/SYS255_F19/wiki/Linux-Commands)
 
+[GNU Emacs Commands](https://github.com/BitterCandies/SYS255_F19/wiki/GNU-emacs-Commands)
+
+
+
 ### Other Things to Note ###
 ad01 hostname is ad01-taozimm
 
