@@ -42,7 +42,7 @@
 
 [GNU Emacs Commands](https://github.com/BitterCandies/SYS255_F19/wiki/GNU-emacs-Commands)
 
-
+[VIM Commands](https://github.com/BitterCandies/SYS255_F19/wiki/VIM-Commands)
 
 ### Other Things to Note ###
 ad01 hostname is ad01-taozimm
