@@ -31,7 +31,7 @@
 
 *dhcp01 login is Tao, password is lshtitbbiee
 
-## [9-19-2019 DHCP Lab](https://docs.google.com/document/d/1ky_V1NkRLDk-wwUivpQw-DvaaSpe95H2ty2phFS_h4s/edit#heading=h.qg0tbd3bytvz) ##
+## [9-19-2019 DHCP Lab](https://docs.google.com/document/d/1ky_V1NkRLDk-wwUivpQw-DvaaSpe95H2ty2phFS_h4s/edit?usp=sharing) ##
    SSH from AD to DHCP and login with DHCP accnt. Configure DHCP services using a text editor (vim maybe) and type "vim /etc/dhcp/dhcpd.conf" then carefully type in the given input. Save in vim using ESC + ":wq". Start dhcpd services with "systemctl start dhcpd". Type "systemctl enable dhcpd" to enable it to start on boot. 
 
 firewall-cmd --list-all
