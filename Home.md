@@ -42,6 +42,13 @@ firewall-cmd --reload
 
    List again to make sure dhcp is on there. Go to Wks01 to change the ipv4 properties again and select obtain things automatically. 
 
+## [9-26-2019 ADDS & Group Policy Lab](https://docs.google.com/document/d/1t4hgMEjNCpoDnINkx8cwJMGImFxAnsMc-Y9OREILc88/edit?usp=sharing) ##
+   On ad01, open server manager then Active Directory Users and Computers via Tools. Create organizational units (OU) SYS255 then inside of that, Accounts, Computers, Groups. Create 3 basic users and add a computer.  Create a global security group and add 2 of the 3 basic users. Go back to server manager and go into Group Policy Management. Create a group policy object (GPO) for the group that was made. Filter the security to apply to the group and remove the authenticated users. Add the computer to the security filtering. Edit the GPO to control the wallpaper policy. Set an image to always be the background of the users in the special group (this will require the disabling of IE Security Configuration in the server manager). 
+   Create another group policy that will disable showing the previously logged in users at the login screen. 
+
+## [10-10-2019 Server Core/Remote Administrator Tools Lab](https://docs.google.com/document/d/1NlJ2XLW0xfEDegOHd4Y-DZZVwOCpAvkFtOQUQk8ThaI/edit?usp=sharing) ##
+   Set ups FileServer01 (fs01) as required. Join the server to the domain. Use sconfig (cmd) to set the ip address, subnet mask, default gateway, DNS, and host name. Navigate as needed. Once the host name is set, reboot the server. Join the AD domain using the sconfig Domain/Workgroup option. Re-login with the adm account. On ad02 as domain admin, in Remote Server Administration Tools Feature, add File Service Tools and File Server Resource Manager tools. Add fs01 to 'all servers' in server manager. Create users alice and bob and add alice to the Sales Users group that you also must create. Use RSAT to add {unfinished log}
+
 ## Other Items to Research ##
 [DSRM](https://github.com/BitterCandies/SYS255_F19/wiki/DSRM)
 
