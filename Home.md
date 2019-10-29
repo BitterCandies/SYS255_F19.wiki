@@ -47,7 +47,15 @@ firewall-cmd --reload
    Create another group policy that will disable showing the previously logged in users at the login screen. 
 
 ## [10-10-2019 Server Core/Remote Administrator Tools Lab](https://docs.google.com/document/d/1NlJ2XLW0xfEDegOHd4Y-DZZVwOCpAvkFtOQUQk8ThaI/edit?usp=sharing) ##
-   Set ups FileServer01 (fs01) as required. Join the server to the domain. Use sconfig (cmd) to set the ip address, subnet mask, default gateway, DNS, and host name. Navigate as needed. Once the host name is set, reboot the server. Join the AD domain using the sconfig Domain/Workgroup option. Re-login with the adm account. On ad02 as domain admin, in Remote Server Administration Tools Feature, add File Service Tools and File Server Resource Manager tools. Add fs01 to 'all servers' in server manager. Create users alice and bob and add alice to the Sales Users group that you also must create. Use RSAT to add {unfinished log}
+   Set ups FileServer01 (fs01) as required. Join the server to the domain. Use sconfig (cmd) to set the ip address, subnet mask, default gateway, DNS, and host name. Navigate as needed. Once the host name is set, reboot the server. Join the AD domain using the sconfig Domain/Workgroup option. Re-login with the adm account. On ad02 as domain admin, in Remote Server Administration Tools Feature, add File Service Tools and File Server Resource Manager tools. Add fs01 to 'all servers' in server manager. Create users alice and bob and add alice to the Sales Users group that you also must create. Use RSAT to add FSRM. Create a Sales Users share based in fs01 that is shared to wks02. 
+
+netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes
+
+this allows the FSRM through the firewall of fs01 to manage it on ad02. I was unable to figure out how to create the mapped drive, even though I would find and follow directions I found as exactly as possible. Perhaps it was some sort of problem with the file share itself?
+
+## [10-17-2019 Blackbelt File Transfer Lab](https://docs.google.com/document/d/1hcZ44bFT7FhOqSCNwbMe8X-6XeS69BrO3oEXd-voL_4/edit?usp=sharing) ##
+   This lab was all about moving files between the different computers and displaying them in different ways. Using gitbash on windows was successful, but not on linux. 
+   The instructions I found on the internet were unclear, it appeared as if the commands for both linux and windows gitbash was the same, which it wasn't really. I did nearly the same thing for both systems but couldn't quite figure out why there were errors with linux. I believe there was some sort of problem where even though a local repo was set up in linux, it wouldn't let me do something with the files that would then let me update the repository...?
 
 ## Other Items to Research ##
 [DSRM](https://github.com/BitterCandies/SYS255_F19/wiki/DSRM)
