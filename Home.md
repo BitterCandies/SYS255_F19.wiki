@@ -56,23 +56,3 @@ this allows the FSRM through the firewall of fs01 to manage it on ad02. I was un
 ## [10-17-2019 Blackbelt File Transfer Lab](https://docs.google.com/document/d/1hcZ44bFT7FhOqSCNwbMe8X-6XeS69BrO3oEXd-voL_4/edit?usp=sharing) ##
    This lab was all about moving files between the different computers and displaying them in different ways. Using gitbash on windows was successful, but not on linux. 
    The instructions I found on the internet were unclear, it appeared as if the commands for both linux and windows gitbash was the same, which it wasn't really. I did nearly the same thing for both systems but couldn't quite figure out why there were errors with linux. I believe there was some sort of problem where even though a local repo was set up in linux, it wouldn't let me do something with the files that would then let me update the repository...?
-
-## Other Items to Research ##
-[DSRM](https://github.com/BitterCandies/SYS255_F19/wiki/DSRM)
-
-[DNS Record Types](https://github.com/BitterCandies/SYS255_F19/wiki/DNS-Record-Types)
-
-[Server Manager](https://github.com/BitterCandies/SYS255_F19/wiki/Server-Manager)
-
-[Linux Commands](https://github.com/BitterCandies/SYS255_F19/wiki/Linux-Commands)
-
-[GNU Emacs Commands](https://github.com/BitterCandies/SYS255_F19/wiki/GNU-emacs-Commands)
-
-[VIM Commands](https://github.com/BitterCandies/SYS255_F19/wiki/VIM-Commands)
-
-### Other Things to Note ###
-ad01 hostname is ad01-taozimm
-
-fw01 hostname is fw1-taozimmerman
-
-dhcp01 hostname is dhcp01-tao
